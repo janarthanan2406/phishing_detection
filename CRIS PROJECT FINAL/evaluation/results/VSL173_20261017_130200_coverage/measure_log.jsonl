@@ -1,0 +1,10 @@
+{"event": "intercept", "id": "8329219d5779", "source": "browser", "target": "https://example.org/?cris_rq1=gmail_web", "status": "Safe", "t_click_ms": 1792223143481.0, "t_launch_ms": null, "t_request_ms": 1792223143764.7854, "server_ms": 398.484}
+{"event": "shown", "id": "8329219d5779", "t_shown_ms": 1792223144718.0, "t_nav_start_ms": 1792223143750.1}
+{"event": "intercept", "id": "7f3645108a87", "source": "browser", "target": "https://example.org/?cris_rq1=whatsapp_web", "status": "Safe", "t_click_ms": 1792223246317.0, "t_launch_ms": null, "t_request_ms": 1792223246515.9033, "server_ms": 21.807}
+{"event": "shown", "id": "7f3645108a87", "t_shown_ms": 1792223246721.0, "t_nav_start_ms": 1792223246510.6}
+{"event": "intercept", "id": "445a2182bdf6", "source": "desktop", "target": "https://example.org/?cris_rq1=whatsapp_desktop", "status": "Safe", "t_click_ms": null, "t_launch_ms": 1792223279135.1, "t_request_ms": 1792223279269.7437, "server_ms": 25.518}
+{"event": "shown", "id": "445a2182bdf6", "t_shown_ms": 1792223279615.0, "t_nav_start_ms": 1792223279248.4}
+{"event": "intercept", "id": "2d0133f0c64a", "source": "desktop", "target": "https://example.org/?cris_rq1=word", "status": "Safe", "t_click_ms": null, "t_launch_ms": 1792223297158.8, "t_request_ms": 1792223297222.3425, "server_ms": 9.069}
+{"event": "shown", "id": "2d0133f0c64a", "t_shown_ms": 1792223297425.0, "t_nav_start_ms": 1792223297210.0}
+{"event": "intercept", "id": "c31c4ad0539b", "source": "desktop", "target": "https://example.org/?cris_rq1=run_dialog", "status": "Safe", "t_click_ms": null, "t_launch_ms": 1792223363647.4, "t_request_ms": 1792223363737.2114, "server_ms": 35.244}
+{"event": "shown", "id": "c31c4ad0539b", "t_shown_ms": 1792223364039.0, "t_nav_start_ms": 1792223363719.8}

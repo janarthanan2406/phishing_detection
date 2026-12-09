@@ -1,0 +1,8 @@
+{
+ "threshold": 0.56,
+ "C": 64.0,
+ "template_weight": 50.0,
+ "seed": 42,
+ "version": "3.1",
+ "trained_on": "fit split (outputs/msg_v31/splits.csv) + OSS notification templates (fit split)"
+}

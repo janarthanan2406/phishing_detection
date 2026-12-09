@@ -1,0 +1,307 @@
+{
+ "machine": "VSL173",
+ "system": "Windows-11-10.0.26200-SP0",
+ "started": "20261017_154651",
+ "rows": [
+  {
+   "source": "gmail_web",
+   "run": 1,
+   "description": "Gmail in Chrome (e-mail to yourself)",
+   "expected_layer": "browser",
+   "result": "checked",
+   "layer": "browser",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 850.0
+  },
+  {
+   "source": "gmail_web",
+   "run": 2,
+   "description": "Gmail in Chrome (e-mail to yourself)",
+   "expected_layer": "browser",
+   "result": "checked",
+   "layer": "browser",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 229.0
+  },
+  {
+   "source": "gmail_web",
+   "run": 3,
+   "description": "Gmail in Chrome (e-mail to yourself)",
+   "expected_layer": "browser",
+   "result": "checked",
+   "layer": "browser",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 279.0
+  },
+  {
+   "source": "gmail_web",
+   "run": 4,
+   "description": "Gmail in Chrome (e-mail to yourself)",
+   "expected_layer": "browser",
+   "result": "checked",
+   "layer": "browser",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 193.0
+  },
+  {
+   "source": "gmail_web",
+   "run": 5,
+   "description": "Gmail in Chrome (e-mail to yourself)",
+   "expected_layer": "browser",
+   "result": "checked",
+   "layer": "browser",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 228.0
+  },
+  {
+   "source": "whatsapp_web",
+   "run": 1,
+   "description": "WhatsApp Web in Chrome",
+   "expected_layer": "browser",
+   "result": "checked",
+   "layer": "browser",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 276.0
+  },
+  {
+   "source": "whatsapp_web",
+   "run": 2,
+   "description": "WhatsApp Web in Chrome",
+   "expected_layer": "browser",
+   "result": "checked",
+   "layer": "browser",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 199.0
+  },
+  {
+   "source": "whatsapp_web",
+   "run": 3,
+   "description": "WhatsApp Web in Chrome",
+   "expected_layer": "browser",
+   "result": "checked",
+   "layer": "browser",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 210.0
+  },
+  {
+   "source": "whatsapp_web",
+   "run": 4,
+   "description": "WhatsApp Web in Chrome",
+   "expected_layer": "browser",
+   "result": "checked",
+   "layer": "browser",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 212.0
+  },
+  {
+   "source": "whatsapp_web",
+   "run": 5,
+   "description": "WhatsApp Web in Chrome",
+   "expected_layer": "browser",
+   "result": "checked",
+   "layer": "browser",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 249.0
+  },
+  {
+   "source": "whatsapp_desktop",
+   "run": 1,
+   "description": "WhatsApp Desktop app",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 391.4
+  },
+  {
+   "source": "whatsapp_desktop",
+   "run": 2,
+   "description": "WhatsApp Desktop app",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 254.2
+  },
+  {
+   "source": "whatsapp_desktop",
+   "run": 3,
+   "description": "WhatsApp Desktop app",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 252.7
+  },
+  {
+   "source": "whatsapp_desktop",
+   "run": 4,
+   "description": "WhatsApp Desktop app",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 284.4
+  },
+  {
+   "source": "whatsapp_desktop",
+   "run": 5,
+   "description": "WhatsApp Desktop app",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 250.9
+  },
+  {
+   "source": "telegram_desktop",
+   "run": 1,
+   "description": "Telegram Desktop app",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 290.9
+  },
+  {
+   "source": "telegram_desktop",
+   "run": 2,
+   "description": "Telegram Desktop app",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 237.2
+  },
+  {
+   "source": "telegram_desktop",
+   "run": 3,
+   "description": "Telegram Desktop app",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 305.1
+  },
+  {
+   "source": "telegram_desktop",
+   "run": 4,
+   "description": "Telegram Desktop app",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 275.5
+  },
+  {
+   "source": "telegram_desktop",
+   "run": 5,
+   "description": "Telegram Desktop app",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 228.9
+  },
+  {
+   "source": "word",
+   "run": 1,
+   "description": "Microsoft Word document (Ctrl+click on the link)",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 259.6
+  },
+  {
+   "source": "word",
+   "run": 2,
+   "description": "Microsoft Word document (Ctrl+click on the link)",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 268.3
+  },
+  {
+   "source": "word",
+   "run": 3,
+   "description": "Microsoft Word document (Ctrl+click on the link)",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 263.3
+  },
+  {
+   "source": "word",
+   "run": 4,
+   "description": "Microsoft Word document (Ctrl+click on the link)",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 259.6
+  },
+  {
+   "source": "word",
+   "run": 5,
+   "description": "Microsoft Word document (Ctrl+click on the link)",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 252.4
+  },
+  {
+   "source": "run_dialog",
+   "run": 1,
+   "description": "Windows Run dialog (Win+R, paste the link, Enter)",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 291.2
+  },
+  {
+   "source": "run_dialog",
+   "run": 2,
+   "description": "Windows Run dialog (Win+R, paste the link, Enter)",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 288.9
+  },
+  {
+   "source": "run_dialog",
+   "run": 3,
+   "description": "Windows Run dialog (Win+R, paste the link, Enter)",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 274.8
+  },
+  {
+   "source": "run_dialog",
+   "run": 4,
+   "description": "Windows Run dialog (Win+R, paste the link, Enter)",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 309.9
+  },
+  {
+   "source": "run_dialog",
+   "run": 5,
+   "description": "Windows Run dialog (Win+R, paste the link, Enter)",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 239.1
+  }
+ ]
+}

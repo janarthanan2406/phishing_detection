@@ -1,0 +1,71 @@
+{
+ "machine": "VSL173",
+ "system": "Windows-11-10.0.26200-SP0",
+ "python": "3.12.4",
+ "started": "20261017_120549",
+ "L1_windows_link_to_check_page": {
+  "total_ms": {
+   "n": 30,
+   "median": 591.9,
+   "p95": 796.0,
+   "mean": 600.7,
+   "min": 503.5,
+   "max": 853.2
+  },
+  "windows_to_launcher_ms": {
+   "n": 30,
+   "median": 323.6,
+   "p95": 400.0,
+   "mean": 327.1,
+   "min": 277.4,
+   "max": 459.4
+  },
+  "launcher_to_cris_ms": {
+   "n": 30,
+   "median": 74.1,
+   "p95": 118.6,
+   "mean": 79.5,
+   "min": 56.6,
+   "max": 136.9
+  },
+  "server_ms": {
+   "n": 30,
+   "median": 4.6,
+   "p95": 24.4,
+   "mean": 7.1,
+   "min": 2.132,
+   "max": 39.108
+  },
+  "cris_to_painted_ms": {
+   "n": 30,
+   "median": 180.9,
+   "p95": 256.1,
+   "mean": 187.0,
+   "min": 130.9,
+   "max": 258.4
+  },
+  "ok": "30/30"
+ },
+ "L2_launcher_process_cris_on": {
+  "total_ms": {
+   "n": 10,
+   "median": 331.3,
+   "p95": 421.7,
+   "mean": 330.5,
+   "min": 253.6,
+   "max": 421.7
+  },
+  "ok": "10/10"
+ },
+ "L3_launcher_process_cris_off": {
+  "total_ms": {
+   "n": 10,
+   "median": 517.9,
+   "p95": 579.9,
+   "mean": 523.6,
+   "min": 502.6,
+   "max": 579.9
+  },
+  "ok": "10/10"
+ }
+}

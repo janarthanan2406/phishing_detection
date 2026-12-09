@@ -1,0 +1,19 @@
+{
+ "updated": "2026-10-24T13:55:28+00:00",
+ "runs_feed_urls_now": 300,
+ "self_test_listed": true,
+ "urls_seen": 2595,
+ "new_this_run": 300,
+ "checked_this_run": 900,
+ "at_first_sight": {
+  "n": 1500,
+  "listed_by_safe_browsing": 0.1127,
+  "flagged_by_cris": 0.968,
+  "flagged_by_cris_not_listed": 1294,
+  "listed_not_flagged_by_cris": 11
+ },
+ "about_a_day_later": {
+  "n": 1396,
+  "listed_by_safe_browsing": 0.1411
+ }
+}

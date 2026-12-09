@@ -1,0 +1,15 @@
+{
+ "threshold": 0.53,
+ "dangerous_from": 0.76,
+ "host_top_n": 100000,
+ "domain_top_n": 10000,
+ "C": 3.0,
+ "tranco_domain_list": "PY35J (generated 2026-10-08)",
+ "tranco_host_list": "Y8GZG (incl. subdomains, generated 2026-10-08)",
+ "trained_on": "fit split of data/urls_all.parquet",
+ "seed": 42,
+ "abused_min_phishing_urls": 5,
+ "embedded_url_check": true,
+ "version": "3.1",
+ "url_shorteners_never_trusted": "PeterDaveHello/url-shorteners @49c02a7 (1,454 unique hosts)"
+}

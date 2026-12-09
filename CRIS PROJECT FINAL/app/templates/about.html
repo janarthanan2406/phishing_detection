@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock %}
+{% block content %}
+<div class="page-container">
+    <div class="about-hero anim-up">
+        <span class="material-icons-round about-shield">security</span>
+        <h1>Cyber Risk Analysis and Intelligence System</h1>
+        <p class="about-lead">
+            CRIS detects phishing URLs and spam or phishing messages with machine-learning models
+            trained on public data, and explains every verdict with the factors behind it.
+        </p>
+    </div>
+
+    <div class="about-features anim-up d1">
+        <div class="af-card">
+            <div class="af-icon af-blue"><span class="material-icons-round">travel_explore</span></div>
+            <h3>URL Inspector</h3>
+            <p>Scores URLs with a logistic regression over host character n-grams, path words and 24 lexical features, combined with a check against well-established sites (Tranco list).</p>
+        </div>
+        <div class="af-card">
+            <div class="af-icon af-orange"><span class="material-icons-round">mail_lock</span></div>
+            <h3>Mail Analyzer</h3>
+            <p>Classifies emails and SMS as spam/phishing or legitimate with a logistic regression over word and character TF-IDF features.</p>
+        </div>
+        <div class="af-card">
+            <div class="af-icon af-purple"><span class="material-icons-round">insights</span></div>
+            <h3>Threat Insights</h3>
+            <p>Shows phishing-related URL words, the risk distribution and message verdicts of recent scans.</p>
+        </div>
+        <div class="af-card">
+            <div class="af-icon af-green"><span class="material-icons-round">description</span></div>
+            <h3>PDF Reports</h3>
+            <p>Generates PDF analysis reports with the verdict, reasons and feature breakdown using ReportLab.</p>
+        </div>
+        <div class="af-card">
+            <div class="af-icon af-red"><span class="material-icons-round">history</span></div>
+            <h3>Activity Vault</h3>
+            <p>Keeps the last 50 scans of the session with timestamps, status and scores (in memory, cleared on restart).</p>
+        </div>
+        <div class="af-card">
+            <div class="af-icon af-teal"><span class="material-icons-round">shield</span></div>
+            <h3>Link Interception</h3>
+            <p>A Chrome extension and a Windows link handler check clicked links with CRIS before they open, and let you continue or leave.</p>
+        </div>
+    </div>
+
+    <div class="card anim-up d2">
+        <h2 class="card-head"><span class="material-icons-round">school</span> Technology Stack</h2>
+        <div class="tech-grid">
+            <div class="tech-item"><strong>Backend</strong><span>Flask (Python)</span></div>
+            <div class="tech-item"><strong>URL Model</strong><span>Logistic Regression + Tranco popularity check</span></div>
+            <div class="tech-item"><strong>Mail Model</strong><span>Word + character TF-IDF + Logistic Regression</span></div>
+            <div class="tech-item"><strong>Reports</strong><span>ReportLab PDF</span></div>
+            <div class="tech-item"><strong>Frontend</strong><span>Vanilla HTML/CSS/JS</span></div>
+            <div class="tech-item"><strong>Icons</strong><span>Material Icons Round</span></div>
+        </div>
+    </div>
+
+    <div class="card anim-up d2">
+        <h2 class="card-head"><span class="material-icons-round">tune</span> Risk Scoring</h2>
+        <div class="score-tiers">
+            <div class="tier t-safe"><span class="t-range">0 – 30</span><span class="t-label">Safe</span></div>
+            <div class="tier t-warn"><span class="t-range">31 – 60</span><span class="t-label">Suspicious</span></div>
+            <div class="tier t-danger"><span class="t-range">61 – 100</span><span class="t-label">Dangerous</span></div>
+        </div>
+        <p class="tier-note">The score shows the URL model's phishing probability on a 0–100 scale: below 0.53 is Safe, 0.53–0.76 Suspicious and above 0.76 Dangerous. Well-established sites score 0 unless the URL forwards to another, unknown site.</p>
+    </div>
+
+    <div class="about-cta anim-up d3">
+        <a href="/" class="action-btn ab-primary"><span class="material-icons-round">rocket_launch</span> Get Started</a>
+    </div>
+</div>
+{% endblock %}

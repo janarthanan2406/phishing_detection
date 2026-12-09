@@ -1,0 +1,324 @@
+{
+ "extension": "C:\\Users\\Lenovo\\Desktop\\FINAL YR PROJECT\\CRIS PROJECT FINAL\\extension",
+ "machine": "VSL173",
+ "system": "Windows-11-10.0.26200-SP0",
+ "python": "3.12.4",
+ "started": "20261016_235607",
+ "rq3": {
+  "S1": {
+   "description": "cross-site link",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S2": {
+   "description": "same-site link",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": ""
+  },
+  "S3": {
+   "description": "www. variant of same site",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": ""
+  },
+  "S4": {
+   "description": "other subdomain of same site",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S5": {
+   "description": "cross-site link, target=_blank",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 2,
+   "observed": {
+    "intercepted": 2,
+    "harness_error": 2,
+    "opened": 1
+   },
+   "design_gap": ""
+  },
+  "S6": {
+   "description": "cross-site link, middle click",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S7": {
+   "description": "known wrapper link (google.com/url)",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S7u": {
+   "description": "unknown redirector with URL parameter",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S19": {
+   "description": "other site whose query points back here",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S20": {
+   "description": "sign-in link with redirect_uri",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S9": {
+   "description": "redirect link, destination in query",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S9c": {
+   "description": "opaque redirect link (shortener-like)",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S12": {
+   "description": "button navigating by script",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": "no link was clicked"
+  },
+  "S13": {
+   "description": "button calling window.open",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": "no link was clicked"
+  },
+  "S14": {
+   "description": "form submission to other site",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": "no link was clicked"
+  },
+  "S15": {
+   "description": "page navigating by itself",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": "no click at all"
+  },
+  "S10": {
+   "description": "Continue after a cross-site link",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": ""
+  },
+  "S9b": {
+   "description": "Continue on an opaque redirect link",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": ""
+  },
+  "S20b": {
+   "description": "Continue on a sign-in link",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": ""
+  },
+  "S7b": {
+   "description": "Continue on a known wrapper link",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": ""
+  },
+  "S8": {
+   "description": "known wrapper link on the wrapper's own host",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S11": {
+   "description": "same link clicked again 3 s after Continue",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S18": {
+   "description": "other cross-site click < 1 s after Continue",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 4,
+   "observed": {
+    "intercepted": 1,
+    "opened": 4
+   },
+   "design_gap": "2 s window after an approval"
+  },
+  "S16": {
+   "description": "CRIS stopped < 30 s ago",
+   "expected": "opened",
+   "runs": 1,
+   "ok": 1,
+   "observed": {
+    "opened": 1
+   },
+   "design_gap": "health result cached for 30 s"
+  },
+  "S17": {
+   "description": "CRIS stopped > 30 s ago",
+   "expected": "opened",
+   "runs": 1,
+   "ok": 1,
+   "observed": {
+    "opened": 1
+   },
+   "design_gap": ""
+  }
+ },
+ "rq2": {
+  "T1_no_extension_cross_site": {
+   "ok": 30,
+   "harness_ms": {
+    "n": 30,
+    "median": 100.9,
+    "p95": 115.2,
+    "mean": 101.5,
+    "min": 86.7,
+    "max": 120.3
+   }
+  },
+  "T2_extension_cris_on_cross_site": {
+   "ok": 30,
+   "harness_ms": {
+    "n": 30,
+    "median": 322.5,
+    "p95": 459.4,
+    "mean": 337.4,
+    "min": 283.4,
+    "max": 465.2
+   },
+   "click_to_painted_ms": {
+    "n": 30,
+    "median": 232.0,
+    "p95": 360.0,
+    "mean": 250.0,
+    "min": 199.0,
+    "max": 400.0
+   },
+   "server_ms": {
+    "n": 30,
+    "median": 5.7,
+    "p95": 9.3,
+    "mean": 6.3,
+    "min": 4.0,
+    "max": 12.5
+   }
+  },
+  "T3_extension_cris_off_cross_site": {
+   "ok": 30,
+   "harness_ms": {
+    "n": 30,
+    "median": 104.6,
+    "p95": 115.9,
+    "mean": 105.2,
+    "min": 96.2,
+    "max": 130.6
+   }
+  },
+  "T4_extension_cris_on_same_site": {
+   "ok": 30,
+   "harness_ms": {
+    "n": 30,
+    "median": 77.8,
+    "p95": 87.8,
+    "mean": 75.6,
+    "min": 59.5,
+    "max": 88.5
+   }
+  }
+ }
+}

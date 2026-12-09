@@ -1,0 +1,2 @@
+{"event": "intercept", "id": "5b1d405416c3", "source": "desktop", "target": "https://example.org/?cris_rq1=telegram_desktop", "status": "Safe", "t_click_ms": null, "t_launch_ms": 1792223569095.9, "t_request_ms": 1792223569253.883, "server_ms": 356.934}
+{"event": "shown", "id": "5b1d405416c3", "t_shown_ms": 1792223570077.0, "t_nav_start_ms": 1792223569208.2}

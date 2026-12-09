@@ -1,0 +1,164 @@
+{% extends "base.html" %}
+{% block title %}Security Check{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='intercept.css') }}">
+{% endblock %}
+{% block content %}
+<div class="page-container">
+
+    {% if error %}
+    <div class="card anim-up">
+        <h2 class="card-head"><span class="material-icons-round">error_outline</span> Cannot Analyse Link</h2>
+        <p>{{ error }}</p>
+        <div class="actions-row">
+            <a href="/url" class="action-btn ab-secondary">
+                <span class="material-icons-round">travel_explore</span> Open URL Inspector
+            </a>
+        </div>
+    </div>
+    {% else %}
+
+    <!-- Interception banner -->
+    <div class="intercept-banner anim-up
+        {% if data.status == 'Safe' %}ib-safe
+        {% elif data.status == 'Suspicious' %}ib-warn
+        {% else %}ib-danger{% endif %}">
+        <span class="material-icons-round">shield</span>
+        <div>
+            <strong>Link intercepted</strong>
+            <p>This link was checked before your browser opened it.</p>
+        </div>
+    </div>
+
+    <div class="url-strip anim-up">
+        <span class="material-icons-round">link</span>
+        <span class="url-mono">{{ url }}</span>
+    </div>
+
+    <!-- Gauge + Status -->
+    <div class="result-hero anim-up d1">
+        <div class="gauge-box">
+            <svg class="gauge-svg" viewBox="0 0 200 200">
+                <circle class="gauge-track" cx="100" cy="100" r="85"/>
+                <circle class="gauge-arc
+                    {% if data.status == 'Safe' %}arc-safe
+                    {% elif data.status == 'Suspicious' %}arc-warn
+                    {% else %}arc-danger{% endif %}"
+                    cx="100" cy="100" r="85"
+                    stroke-dasharray="534"
+                    stroke-dashoffset="{{ 534 - (534 * data.risk_score / 100) }}"
+                    data-target="{{ 534 - (534 * data.risk_score / 100) }}"
+                />
+            </svg>
+            <div class="gauge-inner">
+                <span class="gauge-num" id="gaugeNum" data-target="{{ data.risk_score }}">0</span>
+                <span class="gauge-sub">Risk Score</span>
+            </div>
+        </div>
+        <div class="status-badge
+            {% if data.status == 'Safe' %}sb-safe
+            {% elif data.status == 'Suspicious' %}sb-warn
+            {% else %}sb-danger{% endif %}">
+            <span class="material-icons-round">
+                {% if data.status == 'Safe' %}check_circle
+                {% elif data.status == 'Suspicious' %}warning
+                {% else %}dangerous{% endif %}
+            </span>
+            {{ data.status }}
+        </div>
+    </div>
+
+    <!-- Decision -->
+    <div class="card anim-up d1">
+        <h2 class="card-head"><span class="material-icons-round">rule</span> Your Decision</h2>
+        <p class="intercept-note" id="interceptNote">
+            Continuing opens the original link in this tab. Leaving returns you to the previous page.
+        </p>
+        {% if open_url and open_url != url %}
+        <p class="intercept-note" id="openVia">
+            The link you clicked goes through {{ open_url.split('/')[2] }} first, which forwards to the address checked above.
+        </p>
+        {% endif %}
+        <div class="actions-row">
+            <button class="action-btn ab-primary" id="continueBtn" data-target="{{ open_url or url }}" data-measure-id="{{ measure_id or '' }}">
+                <span class="material-icons-round">arrow_forward</span> Continue to Site
+            </button>
+            <button class="action-btn ab-secondary" id="leaveBtn" data-source="{{ source }}" data-caller-hwnd="{{ caller_hwnd }}">
+                <span class="material-icons-round">arrow_back</span> Leave
+            </button>
+        </div>
+    </div>
+
+    <!-- ML Stats -->
+    <div class="ml-strip anim-up d1">
+        <div class="ml-chip">
+            <span class="ml-k">URL-pattern model</span>
+            <span class="ml-v">{{ data.ml_prediction }}</span>
+        </div>
+        <div class="ml-chip">
+            <span class="ml-k">Confidence</span>
+            <span class="ml-v">{{ data.ml_confidence }}%</span>
+        </div>
+        <div class="ml-chip">
+            <span class="ml-k">Pattern-model phishing prob.</span>
+            <span class="ml-v">{{ data.phishing_probability }}%</span>
+        </div>
+    </div>
+
+    <!-- Reasons -->
+    <div class="card anim-up d2">
+        <h2 class="card-head"><span class="material-icons-round">info</span> Why This Score?</h2>
+        <ul class="reason-list">
+            {% for reason in data.reasons %}
+            <li class="reason-row">
+                <span class="material-icons-round reason-dot
+                    {% if data.status == 'Safe' %}dot-safe
+                    {% elif data.status == 'Suspicious' %}dot-warn
+                    {% else %}dot-danger{% endif %}">
+                    {% if data.status == 'Safe' %}check{% elif data.status == 'Suspicious' %}priority_high{% else %}close{% endif %}
+                </span>
+                <span>{{ reason }}</span>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <!-- Feature Breakdown -->
+    <div class="card anim-up d2">
+        <h2 class="card-head"><span class="material-icons-round">table_chart</span> Feature Breakdown</h2>
+        <div class="feat-grid">
+            {% for feat in data.features %}
+            <div class="feat-chip">
+                <div class="feat-top">
+                    <span class="feat-name">{{ feat.name }}</span>
+                    <span class="feat-val">{{ feat.value }}</span>
+                </div>
+                <div class="feat-bar-bg">
+                    <div class="feat-bar-fill" data-importance="{{ feat.importance }}"></div>
+                </div>
+                <span class="feat-imp">{{ feat.importance }}% importance</span>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="actions-row anim-up d3">
+        <button class="action-btn ab-secondary" onclick="generateReport('url', event)">
+            <span class="material-icons-round">picture_as_pdf</span> Download Report
+        </button>
+        <a href="/url" class="action-btn ab-secondary">
+            <span class="material-icons-round">travel_explore</span> Open URL Inspector
+        </a>
+    </div>
+
+    <script id="resultData" type="application/json">{{ data | tojson }}</script>
+    <script id="resultUrl" type="application/json">{{ url | tojson }}</script>
+    {% endif %}
+</div>
+{% endblock %}
+
+{% block scripts %}
+{% if not error %}
+<script src="{{ url_for('static', filename='intercept.js') }}"></script>
+{% endif %}
+{% endblock %}

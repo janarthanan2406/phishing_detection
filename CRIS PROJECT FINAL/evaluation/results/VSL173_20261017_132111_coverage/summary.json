@@ -1,0 +1,84 @@
+{
+ "machine": "VSL173",
+ "system": "Windows-11-10.0.26200-SP0",
+ "started": "20261017_132111",
+ "rows": [
+  {
+   "source": "gmail_web",
+   "description": "Gmail in Chrome (e-mail to yourself)",
+   "expected_layer": "browser",
+   "result": "skipped"
+  },
+  {
+   "source": "outlook_web",
+   "description": "Outlook.com in Chrome (e-mail to yourself)",
+   "expected_layer": "browser",
+   "result": "skipped"
+  },
+  {
+   "source": "whatsapp_web",
+   "description": "WhatsApp Web in Chrome",
+   "expected_layer": "browser",
+   "result": "skipped"
+  },
+  {
+   "source": "web_page",
+   "description": "Ordinary web page in Chrome (e.g. a link in a Wikipedia article)",
+   "expected_layer": "browser",
+   "result": "skipped"
+  },
+  {
+   "source": "whatsapp_desktop",
+   "description": "WhatsApp Desktop app",
+   "expected_layer": "desktop",
+   "result": "skipped"
+  },
+  {
+   "source": "telegram_desktop",
+   "description": "Telegram Desktop app",
+   "expected_layer": "desktop",
+   "result": "checked",
+   "layer": "desktop",
+   "verdict": "Safe",
+   "click_to_check_page_ms": 981.1
+  },
+  {
+   "source": "word",
+   "description": "Microsoft Word document (Ctrl+click on the link)",
+   "expected_layer": "desktop",
+   "result": "other",
+   "note": "s"
+  },
+  {
+   "source": "pdf_reader",
+   "description": "PDF opened in Adobe Acrobat Reader",
+   "expected_layer": "desktop",
+   "result": "skipped"
+  },
+  {
+   "source": "pdf_in_edge",
+   "description": "PDF opened in Microsoft Edge",
+   "expected_layer": "desktop",
+   "result": "other",
+   "note": "s"
+  },
+  {
+   "source": "outlook_desktop",
+   "description": "Outlook desktop app (if installed)",
+   "expected_layer": "desktop",
+   "result": "skipped"
+  },
+  {
+   "source": "teams_desktop",
+   "description": "Microsoft Teams desktop app (if installed)",
+   "expected_layer": "desktop",
+   "result": "skipped"
+  },
+  {
+   "source": "run_dialog",
+   "description": "Windows Run dialog (Win+R, paste the link, Enter)",
+   "expected_layer": "desktop",
+   "result": "skipped"
+  }
+ ]
+}

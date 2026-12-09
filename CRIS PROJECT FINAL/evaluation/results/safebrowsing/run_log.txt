@@ -1,0 +1,177 @@
+
+=== run started 2026-10-17T10:09:15+00:00 ===
+[OK] Loaded CRIS v3.1 models from app/models
+{
+ "updated": "2026-10-17T10:09:15+00:00",
+ "runs_feed_urls_now": 300,
+ "self_test_listed": true,
+ "urls_seen": 300,
+ "new_this_run": 0,
+ "checked_this_run": 300,
+ "at_first_sight": {
+  "n": 0,
+  "listed_by_safe_browsing": null,
+  "flagged_by_cris": null,
+  "flagged_by_cris_not_listed": 0,
+  "listed_not_flagged_by_cris": 0
+ },
+ "about_a_day_later": {
+  "n": 0,
+  "listed_by_safe_browsing": null
+ }
+}
+
+Done. Run again in about 12 hours.
+
+=== run started 2026-10-17T13:00:01+00:00 ===
+[OK] Loaded CRIS v3.1 models from app/models
+{
+ "updated": "2026-10-17T13:00:01+00:00",
+ "runs_feed_urls_now": 300,
+ "self_test_listed": true,
+ "urls_seen": 600,
+ "new_this_run": 300,
+ "checked_this_run": 600,
+ "at_first_sight": {
+  "n": 300,
+  "listed_by_safe_browsing": 0.1033,
+  "flagged_by_cris": 0.9667,
+  "flagged_by_cris_not_listed": 261,
+  "listed_not_flagged_by_cris": 2
+ },
+ "about_a_day_later": {
+  "n": 0,
+  "listed_by_safe_browsing": null
+ }
+}
+
+Done. Run again in about 12 hours.
+
+=== run started 2026-10-18T01:00:02+00:00 ===
+[OK] Loaded CRIS v3.1 models from app/models
+Safe Browsing request failed (HTTP 429): �Quota exceeded for quota metric 'SearchUrls requests' and limit 'SearchUrls requests per day' of service 'safebrowsing.googleapis.com' for consumer 'project_number:220990941137'.�
+(type.googleapis.com/google.rpc.ErrorInfo�
+RATE_LIMIT_EXCEEDEDgoogleapis.com@
+quota_metric0safebrowsing.g
+
+=== run started 2026-10-19T01:00:02+00:00 ===
+[OK] Loaded CRIS v3.1 models from app/models
+{
+ "updated": "2026-10-19T01:00:03+00:00",
+ "runs_feed_urls_now": 300,
+ "self_test_listed": true,
+ "urls_seen": 1170,
+ "new_this_run": 300,
+ "checked_this_run": 1170,
+ "at_first_sight": {
+  "n": 600,
+  "listed_by_safe_browsing": 0.085,
+  "flagged_by_cris": 0.9617,
+  "flagged_by_cris_not_listed": 530,
+  "listed_not_flagged_by_cris": 4
+ },
+ "about_a_day_later": {
+  "n": 570,
+  "listed_by_safe_browsing": 0.1123
+ }
+}
+
+Done. Run again in about 12 hours.
+
+=== run started 2026-10-19T13:00:01+00:00 ===
+[OK] Loaded CRIS v3.1 models from app/models
+Safe Browsing request failed (HTTP 429): �Quota exceeded for quota metric 'SearchUrls requests' and limit 'SearchUrls requests per day' of service 'safebrowsing.googleapis.com' for consumer 'project_number:220990941137'.�
+(type.googleapis.com/google.rpc.ErrorInfo�
+RATE_LIMIT_EXCEEDEDgoogleapis.com
+window_start_time
+179239320
+
+=== run started 2026-10-20T01:00:03+00:00 ===
+[OK] Loaded CRIS v3.1 models from app/models
+Safe Browsing request failed (HTTP 429): �Quota exceeded for quota metric 'SearchUrls requests' and limit 'SearchUrls requests per day' of service 'safebrowsing.googleapis.com' for consumer 'project_number:220990941137'.�
+(type.googleapis.com/google.rpc.ErrorInfo�
+RATE_LIMIT_EXCEEDEDgoogleapis.com
+quota_locationglobal
+
+qu
+
+=== run started 2026-10-22T14:32:49+00:00 ===
+[OK] Loaded CRIS v3.1 models from app/models
+{
+ "updated": "2026-10-22T14:32:53+00:00",
+ "runs_feed_urls_now": 300,
+ "self_test_listed": true,
+ "urls_seen": 1995,
+ "new_this_run": 300,
+ "checked_this_run": 526,
+ "at_first_sight": {
+  "n": 900,
+  "listed_by_safe_browsing": 0.0989,
+  "flagged_by_cris": 0.9689,
+  "flagged_by_cris_not_listed": 788,
+  "listed_not_flagged_by_cris": 5
+ },
+ "about_a_day_later": {
+  "n": 796,
+  "listed_by_safe_browsing": 0.1256
+ }
+}
+
+Done. Run again in about 12 hours.
+
+=== run started 2026-10-23T13:31:10+00:00 ===
+[OK] Loaded CRIS v3.1 models from app/models
+{
+ "updated": "2026-10-23T13:31:11+00:00",
+ "runs_feed_urls_now": 300,
+ "self_test_listed": true,
+ "urls_seen": 2295,
+ "new_this_run": 300,
+ "checked_this_run": 600,
+ "at_first_sight": {
+  "n": 1200,
+  "listed_by_safe_browsing": 0.1167,
+  "flagged_by_cris": 0.9692,
+  "flagged_by_cris_not_listed": 1030,
+  "listed_not_flagged_by_cris": 7
+ },
+ "about_a_day_later": {
+  "n": 1096,
+  "listed_by_safe_browsing": 0.1277
+ }
+}
+
+Done. Run again in about 12 hours.
+
+=== run started 2026-10-24T13:55:26+00:00 ===
+[OK] Loaded CRIS v3.1 models from app/models
+{
+ "updated": "2026-10-24T13:55:28+00:00",
+ "runs_feed_urls_now": 300,
+ "self_test_listed": true,
+ "urls_seen": 2595,
+ "new_this_run": 300,
+ "checked_this_run": 900,
+ "at_first_sight": {
+  "n": 1500,
+  "listed_by_safe_browsing": 0.1127,
+  "flagged_by_cris": 0.968,
+  "flagged_by_cris_not_listed": 1294,
+  "listed_not_flagged_by_cris": 11
+ },
+ "about_a_day_later": {
+  "n": 1396,
+  "listed_by_safe_browsing": 0.1411
+ }
+}
+
+Done. Run again in about 12 hours.
+
+=== run started 2026-10-25T13:00:02+00:00 ===
+[OK] Loaded CRIS v3.1 models from app/models
+Safe Browsing request failed (HTTP 429): �Quota exceeded for quota metric 'SearchUrls requests' and limit 'SearchUrls requests per day' of service 'safebrowsing.googleapis.com' for consumer 'project_number:220990941137'.�
+(type.googleapis.com/google.rpc.ErrorInfo�
+RATE_LIMIT_EXCEEDEDgoogleapis.com
+
+quota_unit1/d/{project}1
+

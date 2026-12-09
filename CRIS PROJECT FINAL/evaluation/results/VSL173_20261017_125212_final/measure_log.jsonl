@@ -1,0 +1,251 @@
+{"event": "intercept", "id": "e6088f8338eb", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221743218.0, "t_launch_ms": null, "t_request_ms": 1792221743293.946, "server_ms": 151.881}
+{"event": "intercept", "id": "deb8c5ab53e7", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221743218.0, "t_launch_ms": null, "t_request_ms": 1792221743422.4004, "server_ms": 60.215}
+{"event": "intercept", "id": "033ff0772e63", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221743218.0, "t_launch_ms": null, "t_request_ms": 1792221743401.4639, "server_ms": 82.148}
+{"event": "shown", "id": "deb8c5ab53e7", "t_shown_ms": 1792221744170.0, "t_nav_start_ms": 1792221743398.1}
+{"event": "intercept", "id": "b1624badcae8", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221745038.0, "t_launch_ms": null, "t_request_ms": 1792221745189.381, "server_ms": 5.031}
+{"event": "shown", "id": "b1624badcae8", "t_shown_ms": 1792221745324.0, "t_nav_start_ms": 1792221745187.0}
+{"event": "intercept", "id": "22b5cd2fc596", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221746687.0, "t_launch_ms": null, "t_request_ms": 1792221746706.2607, "server_ms": 6.442}
+{"event": "shown", "id": "22b5cd2fc596", "t_shown_ms": 1792221746869.0, "t_nav_start_ms": 1792221746704.3}
+{"event": "intercept", "id": "e66fbc565471", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221748204.0, "t_launch_ms": null, "t_request_ms": 1792221748237.4424, "server_ms": 4.008}
+{"event": "shown", "id": "e66fbc565471", "t_shown_ms": 1792221748431.0, "t_nav_start_ms": 1792221748228.7}
+{"event": "intercept", "id": "c14a73358b8f", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221749803.0, "t_launch_ms": null, "t_request_ms": 1792221749823.0889, "server_ms": 4.332}
+{"event": "shown", "id": "c14a73358b8f", "t_shown_ms": 1792221750020.0, "t_nav_start_ms": 1792221749821.0}
+{"event": "intercept", "id": "9e259e4ebca9", "source": "browser", "target": "http://shop.a.test:8800/landing", "status": "Suspicious", "t_click_ms": 1792221764957.0, "t_launch_ms": null, "t_request_ms": 1792221764990.3037, "server_ms": 5.83}
+{"event": "intercept", "id": "a904dbd5857f", "source": "browser", "target": "http://shop.a.test:8800/landing", "status": "Suspicious", "t_click_ms": 1792221764957.0, "t_launch_ms": null, "t_request_ms": 1792221765032.0342, "server_ms": 5.003}
+{"event": "shown", "id": "a904dbd5857f", "t_shown_ms": 1792221765171.0, "t_nav_start_ms": 1792221765029.5}
+{"event": "intercept", "id": "ea4629804288", "source": "browser", "target": "http://shop.a.test:8800/landing", "status": "Suspicious", "t_click_ms": 1792221766536.0, "t_launch_ms": null, "t_request_ms": 1792221766572.4436, "server_ms": 5.399}
+{"event": "intercept", "id": "39f2c38fbf37", "source": "browser", "target": "http://shop.a.test:8800/landing", "status": "Suspicious", "t_click_ms": 1792221766536.0, "t_launch_ms": null, "t_request_ms": 1792221766618.3389, "server_ms": 4.027}
+{"event": "shown", "id": "39f2c38fbf37", "t_shown_ms": 1792221766780.0, "t_nav_start_ms": 1792221766615.5}
+{"event": "intercept", "id": "263e1745374f", "source": "browser", "target": "http://shop.a.test:8800/landing", "status": "Suspicious", "t_click_ms": 1792221768155.0, "t_launch_ms": null, "t_request_ms": 1792221768202.164, "server_ms": 6.741}
+{"event": "intercept", "id": "e6e4eb4760a3", "source": "browser", "target": "http://shop.a.test:8800/landing", "status": "Suspicious", "t_click_ms": 1792221768155.0, "t_launch_ms": null, "t_request_ms": 1792221768254.242, "server_ms": 0.552}
+{"event": "shown", "id": "e6e4eb4760a3", "t_shown_ms": 1792221768429.0, "t_nav_start_ms": 1792221768249.5}
+{"event": "intercept", "id": "a409393084c8", "source": "browser", "target": "http://shop.a.test:8800/landing", "status": "Suspicious", "t_click_ms": 1792221769735.0, "t_launch_ms": null, "t_request_ms": 1792221769754.0518, "server_ms": 3.011}
+{"event": "shown", "id": "a409393084c8", "t_shown_ms": 1792221769892.0, "t_nav_start_ms": 1792221769751.4}
+{"event": "intercept", "id": "dddfbb4b4da1", "source": "browser", "target": "http://shop.a.test:8800/landing", "status": "Suspicious", "t_click_ms": 1792221771252.0, "t_launch_ms": null, "t_request_ms": 1792221771270.7385, "server_ms": 6.005}
+{"event": "shown", "id": "dddfbb4b4da1", "t_shown_ms": 1792221771412.0, "t_nav_start_ms": 1792221771268.6}
+{"event": "intercept", "id": "9742cd68853f", "source": "browser", "target": "http://c.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221772843.0, "t_launch_ms": null, "t_request_ms": 1792221772919.7153, "server_ms": 8.889}
+{"event": "shown", "id": "9742cd68853f", "t_shown_ms": 1792221773129.0, "t_nav_start_ms": 1792221772914.9}
+{"event": "intercept", "id": "4e35eb74f8a1", "source": "browser", "target": "http://c.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221774417.0, "t_launch_ms": null, "t_request_ms": 1792221774472.2283, "server_ms": 7.518}
+{"event": "shown", "id": "4e35eb74f8a1", "t_shown_ms": 1792221774611.0, "t_nav_start_ms": 1792221774469.8}
+{"event": "intercept", "id": "6f98ef1623d3", "source": "browser", "target": "http://c.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221775906.0, "t_launch_ms": null, "t_request_ms": 1792221775954.9143, "server_ms": 6.004}
+{"event": "shown", "id": "6f98ef1623d3", "t_shown_ms": 1792221776095.0, "t_nav_start_ms": 1792221775952.4}
+{"event": "intercept", "id": "c5ff494b3a09", "source": "browser", "target": "http://c.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221777418.0, "t_launch_ms": null, "t_request_ms": 1792221777475.1833, "server_ms": 8.077}
+{"event": "shown", "id": "c5ff494b3a09", "t_shown_ms": 1792221777693.0, "t_nav_start_ms": 1792221777471.7}
+{"event": "intercept", "id": "b06f98765bcf", "source": "browser", "target": "http://c.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221778983.0, "t_launch_ms": null, "t_request_ms": 1792221779051.2183, "server_ms": 5.696}
+{"event": "shown", "id": "b06f98765bcf", "t_shown_ms": 1792221779220.0, "t_nav_start_ms": 1792221779046.2}
+{"event": "intercept", "id": "f0443d11b9bd", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221780568.0, "t_launch_ms": null, "t_request_ms": 1792221780608.6924, "server_ms": 5.897}
+{"event": "shown", "id": "f0443d11b9bd", "t_shown_ms": 1792221780843.0, "t_nav_start_ms": 1792221780605.9}
+{"event": "intercept", "id": "354fc3b223a3", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221782053.0, "t_launch_ms": null, "t_request_ms": 1792221782085.8904, "server_ms": 4.214}
+{"event": "shown", "id": "354fc3b223a3", "t_shown_ms": 1792221782388.0, "t_nav_start_ms": 1792221782082.4}
+{"event": "intercept", "id": "47e95c2e713b", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221783551.0, "t_launch_ms": null, "t_request_ms": 1792221783585.9465, "server_ms": 4.964}
+{"event": "shown", "id": "47e95c2e713b", "t_shown_ms": 1792221783822.0, "t_nav_start_ms": 1792221783581.8}
+{"event": "intercept", "id": "650f8addbcc9", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221785018.0, "t_launch_ms": null, "t_request_ms": 1792221785051.0454, "server_ms": 6.071}
+{"event": "shown", "id": "650f8addbcc9", "t_shown_ms": 1792221785293.0, "t_nav_start_ms": 1792221785047.3}
+{"event": "intercept", "id": "e295d2d1b13f", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221786483.0, "t_launch_ms": null, "t_request_ms": 1792221786515.8894, "server_ms": 6.502}
+{"event": "shown", "id": "e295d2d1b13f", "t_shown_ms": 1792221786762.0, "t_nav_start_ms": 1792221786512.6}
+{"event": "intercept", "id": "53f6fd7376c0", "source": "browser", "target": "http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221787935.0, "t_launch_ms": null, "t_request_ms": 1792221787969.7207, "server_ms": 5.999}
+{"event": "shown", "id": "53f6fd7376c0", "t_shown_ms": 1792221788101.0, "t_nav_start_ms": 1792221787967.1}
+{"event": "intercept", "id": "b7b53d267c0c", "source": "browser", "target": "http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221789457.0, "t_launch_ms": null, "t_request_ms": 1792221789487.7698, "server_ms": 7.188}
+{"event": "shown", "id": "b7b53d267c0c", "t_shown_ms": 1792221789623.0, "t_nav_start_ms": 1792221789484.4}
+{"event": "intercept", "id": "0fa18d719003", "source": "browser", "target": "http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221790971.0, "t_launch_ms": null, "t_request_ms": 1792221791001.1697, "server_ms": 7.158}
+{"event": "shown", "id": "0fa18d719003", "t_shown_ms": 1792221791124.0, "t_nav_start_ms": 1792221790998.9}
+{"event": "intercept", "id": "3c1b091a5334", "source": "browser", "target": "http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221792455.0, "t_launch_ms": null, "t_request_ms": 1792221792484.0166, "server_ms": 6.58}
+{"event": "shown", "id": "3c1b091a5334", "t_shown_ms": 1792221792616.0, "t_nav_start_ms": 1792221792481.5}
+{"event": "intercept", "id": "3b698d8c0648", "source": "browser", "target": "http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221793986.0, "t_launch_ms": null, "t_request_ms": 1792221794015.0452, "server_ms": 6.166}
+{"event": "shown", "id": "3b698d8c0648", "t_shown_ms": 1792221794136.0, "t_nav_start_ms": 1792221794011.0}
+{"event": "intercept", "id": "6250f7e3c617", "source": "browser", "target": "http://wrap.test:8800/url?q=http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221795502.0, "t_launch_ms": null, "t_request_ms": 1792221795546.361, "server_ms": 9.608}
+{"event": "shown", "id": "6250f7e3c617", "t_shown_ms": 1792221795738.0, "t_nav_start_ms": 1792221795539.4}
+{"event": "intercept", "id": "9945baeb432d", "source": "browser", "target": "http://wrap.test:8800/url?q=http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221797153.0, "t_launch_ms": null, "t_request_ms": 1792221797185.9062, "server_ms": 6.414}
+{"event": "shown", "id": "9945baeb432d", "t_shown_ms": 1792221797368.0, "t_nav_start_ms": 1792221797182.3}
+{"event": "intercept", "id": "61c0cd9d20e0", "source": "browser", "target": "http://wrap.test:8800/url?q=http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221798786.0, "t_launch_ms": null, "t_request_ms": 1792221798821.9111, "server_ms": 8.233}
+{"event": "shown", "id": "61c0cd9d20e0", "t_shown_ms": 1792221799053.0, "t_nav_start_ms": 1792221798818.1}
+{"event": "intercept", "id": "0906f30b3f14", "source": "browser", "target": "http://wrap.test:8800/url?q=http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221800540.0, "t_launch_ms": null, "t_request_ms": 1792221800589.8794, "server_ms": 8.447}
+{"event": "shown", "id": "0906f30b3f14", "t_shown_ms": 1792221800829.0, "t_nav_start_ms": 1792221800584.3}
+{"event": "intercept", "id": "032d31e16af5", "source": "browser", "target": "http://wrap.test:8800/url?q=http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221802187.0, "t_launch_ms": null, "t_request_ms": 1792221802226.986, "server_ms": 8.618}
+{"event": "shown", "id": "032d31e16af5", "t_shown_ms": 1792221802421.0, "t_nav_start_ms": 1792221802221.5}
+{"event": "intercept", "id": "6981dd3a9b9a", "source": "browser", "target": "http://evil.test:8800/login?next=http://a.test:8800/", "status": "Dangerous", "t_click_ms": 1792221803769.0, "t_launch_ms": null, "t_request_ms": 1792221803794.8743, "server_ms": 9.969}
+{"event": "shown", "id": "6981dd3a9b9a", "t_shown_ms": 1792221803999.0, "t_nav_start_ms": 1792221803790.7}
+{"event": "intercept", "id": "2af7c46f68fc", "source": "browser", "target": "http://evil.test:8800/login?next=http://a.test:8800/", "status": "Dangerous", "t_click_ms": 1792221805352.0, "t_launch_ms": null, "t_request_ms": 1792221805379.9429, "server_ms": 6.154}
+{"event": "shown", "id": "2af7c46f68fc", "t_shown_ms": 1792221805606.0, "t_nav_start_ms": 1792221805376.0}
+{"event": "intercept", "id": "7f8091a24555", "source": "browser", "target": "http://evil.test:8800/login?next=http://a.test:8800/", "status": "Dangerous", "t_click_ms": 1792221806985.0, "t_launch_ms": null, "t_request_ms": 1792221807005.8616, "server_ms": 5.377}
+{"event": "shown", "id": "7f8091a24555", "t_shown_ms": 1792221807187.0, "t_nav_start_ms": 1792221807002.8}
+{"event": "intercept", "id": "f7ee6e1c5679", "source": "browser", "target": "http://evil.test:8800/login?next=http://a.test:8800/", "status": "Dangerous", "t_click_ms": 1792221808555.0, "t_launch_ms": null, "t_request_ms": 1792221808576.1035, "server_ms": 5.491}
+{"event": "shown", "id": "f7ee6e1c5679", "t_shown_ms": 1792221808799.0, "t_nav_start_ms": 1792221808573.1}
+{"event": "intercept", "id": "5b6d29606391", "source": "browser", "target": "http://evil.test:8800/login?next=http://a.test:8800/", "status": "Dangerous", "t_click_ms": 1792221810185.0, "t_launch_ms": null, "t_request_ms": 1792221810207.6084, "server_ms": 6.543}
+{"event": "shown", "id": "5b6d29606391", "t_shown_ms": 1792221810447.0, "t_nav_start_ms": 1792221810204.7}
+{"event": "intercept", "id": "177d57361e71", "source": "browser", "target": "http://login.test:8800/auth?client_id=x&redirect_uri=http://c.test:8800/cb", "status": "Dangerous", "t_click_ms": 1792221811807.0, "t_launch_ms": null, "t_request_ms": 1792221811833.613, "server_ms": 7.03}
+{"event": "shown", "id": "177d57361e71", "t_shown_ms": 1792221812017.0, "t_nav_start_ms": 1792221811827.3}
+{"event": "intercept", "id": "9962ab7c35b9", "source": "browser", "target": "http://login.test:8800/auth?client_id=x&redirect_uri=http://c.test:8800/cb", "status": "Dangerous", "t_click_ms": 1792221813402.0, "t_launch_ms": null, "t_request_ms": 1792221813426.2842, "server_ms": 4.624}
+{"event": "shown", "id": "9962ab7c35b9", "t_shown_ms": 1792221813607.0, "t_nav_start_ms": 1792221813422.0}
+{"event": "intercept", "id": "1582be2c974c", "source": "browser", "target": "http://login.test:8800/auth?client_id=x&redirect_uri=http://c.test:8800/cb", "status": "Dangerous", "t_click_ms": 1792221815021.0, "t_launch_ms": null, "t_request_ms": 1792221815080.7507, "server_ms": 0.733}
+{"event": "shown", "id": "1582be2c974c", "t_shown_ms": 1792221815425.0, "t_nav_start_ms": 1792221815073.6}
+{"event": "intercept", "id": "7f628b6dea1f", "source": "browser", "target": "http://login.test:8800/auth?client_id=x&redirect_uri=http://c.test:8800/cb", "status": "Dangerous", "t_click_ms": 1792221816670.0, "t_launch_ms": null, "t_request_ms": 1792221816696.853, "server_ms": 6.414}
+{"event": "shown", "id": "7f628b6dea1f", "t_shown_ms": 1792221816885.0, "t_nav_start_ms": 1792221816690.4}
+{"event": "intercept", "id": "2d2c6a0fb7e2", "source": "browser", "target": "http://login.test:8800/auth?client_id=x&redirect_uri=http://c.test:8800/cb", "status": "Dangerous", "t_click_ms": 1792221818252.0, "t_launch_ms": null, "t_request_ms": 1792221818275.174, "server_ms": 5.388}
+{"event": "shown", "id": "2d2c6a0fb7e2", "t_shown_ms": 1792221818467.0, "t_nav_start_ms": 1792221818271.5}
+{"event": "intercept", "id": "c1d334372756", "source": "browser", "target": "http://b.test:8800/redirect?to=http://c.test:8800/final", "status": "Dangerous", "t_click_ms": 1792221819834.0, "t_launch_ms": null, "t_request_ms": 1792221819864.796, "server_ms": 6.276}
+{"event": "shown", "id": "c1d334372756", "t_shown_ms": 1792221819993.0, "t_nav_start_ms": 1792221819861.9}
+{"event": "intercept", "id": "cdaf6f64a2cc", "source": "browser", "target": "http://b.test:8800/redirect?to=http://c.test:8800/final", "status": "Dangerous", "t_click_ms": 1792221821386.0, "t_launch_ms": null, "t_request_ms": 1792221821425.5847, "server_ms": 7.986}
+{"event": "shown", "id": "cdaf6f64a2cc", "t_shown_ms": 1792221821675.0, "t_nav_start_ms": 1792221821420.5}
+{"event": "intercept", "id": "35d121322351", "source": "browser", "target": "http://b.test:8800/redirect?to=http://c.test:8800/final", "status": "Dangerous", "t_click_ms": 1792221822986.0, "t_launch_ms": null, "t_request_ms": 1792221823014.0432, "server_ms": 6.685}
+{"event": "shown", "id": "35d121322351", "t_shown_ms": 1792221823135.0, "t_nav_start_ms": 1792221823010.5}
+{"event": "intercept", "id": "ca6a472c3ba2", "source": "browser", "target": "http://b.test:8800/redirect?to=http://c.test:8800/final", "status": "Dangerous", "t_click_ms": 1792221824468.0, "t_launch_ms": null, "t_request_ms": 1792221824498.906, "server_ms": 6.252}
+{"event": "shown", "id": "ca6a472c3ba2", "t_shown_ms": 1792221824694.0, "t_nav_start_ms": 1792221824495.3}
+{"event": "intercept", "id": "aaaecd206a0b", "source": "browser", "target": "http://b.test:8800/redirect?to=http://c.test:8800/final", "status": "Dangerous", "t_click_ms": 1792221826120.0, "t_launch_ms": null, "t_request_ms": 1792221826151.3977, "server_ms": 6.537}
+{"event": "shown", "id": "aaaecd206a0b", "t_shown_ms": 1792221826296.0, "t_nav_start_ms": 1792221826148.6}
+{"event": "intercept", "id": "c27882a4f661", "source": "browser", "target": "http://b.test:8800/go/abc", "status": "Dangerous", "t_click_ms": 1792221827602.0, "t_launch_ms": null, "t_request_ms": 1792221827631.1868, "server_ms": 7.17}
+{"event": "shown", "id": "c27882a4f661", "t_shown_ms": 1792221827755.0, "t_nav_start_ms": 1792221827626.8}
+{"event": "intercept", "id": "85b36967115b", "source": "browser", "target": "http://b.test:8800/go/abc", "status": "Dangerous", "t_click_ms": 1792221829102.0, "t_launch_ms": null, "t_request_ms": 1792221829131.8752, "server_ms": 6.4}
+{"event": "shown", "id": "85b36967115b", "t_shown_ms": 1792221829254.0, "t_nav_start_ms": 1792221829128.1}
+{"event": "intercept", "id": "0e8ef0b5fc52", "source": "browser", "target": "http://b.test:8800/go/abc", "status": "Dangerous", "t_click_ms": 1792221830601.0, "t_launch_ms": null, "t_request_ms": 1792221830638.524, "server_ms": 9.498}
+{"event": "shown", "id": "0e8ef0b5fc52", "t_shown_ms": 1792221830876.0, "t_nav_start_ms": 1792221830634.5}
+{"event": "intercept", "id": "c73403f0a123", "source": "browser", "target": "http://b.test:8800/go/abc", "status": "Dangerous", "t_click_ms": 1792221832218.0, "t_launch_ms": null, "t_request_ms": 1792221832253.8584, "server_ms": 5.706}
+{"event": "shown", "id": "c73403f0a123", "t_shown_ms": 1792221832501.0, "t_nav_start_ms": 1792221832250.4}
+{"event": "intercept", "id": "9fbd40b82eba", "source": "browser", "target": "http://b.test:8800/go/abc", "status": "Dangerous", "t_click_ms": 1792221833902.0, "t_launch_ms": null, "t_request_ms": 1792221833933.0554, "server_ms": 6.285}
+{"event": "shown", "id": "9fbd40b82eba", "t_shown_ms": 1792221834056.0, "t_nav_start_ms": 1792221833928.9}
+{"event": "intercept", "id": "3d23280bc050", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221866356.0, "t_launch_ms": null, "t_request_ms": 1792221866384.8992, "server_ms": 7.559}
+{"event": "shown", "id": "3d23280bc050", "t_shown_ms": 1792221866563.0, "t_nav_start_ms": 1792221866382.1}
+{"event": "intercept", "id": "9199a1223fe9", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221871719.0, "t_launch_ms": null, "t_request_ms": 1792221871741.9226, "server_ms": 5.527}
+{"event": "shown", "id": "9199a1223fe9", "t_shown_ms": 1792221871926.0, "t_nav_start_ms": 1792221871737.9}
+{"event": "intercept", "id": "582031010fdc", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221877019.0, "t_launch_ms": null, "t_request_ms": 1792221877041.927, "server_ms": 4.64}
+{"event": "shown", "id": "582031010fdc", "t_shown_ms": 1792221877245.0, "t_nav_start_ms": 1792221877037.9}
+{"event": "intercept", "id": "f4d97bf5cca2", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221882089.0, "t_launch_ms": null, "t_request_ms": 1792221882113.2996, "server_ms": 6.585}
+{"event": "shown", "id": "f4d97bf5cca2", "t_shown_ms": 1792221882293.0, "t_nav_start_ms": 1792221882108.3}
+{"event": "intercept", "id": "9a2bf3c7fa21", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221887485.0, "t_launch_ms": null, "t_request_ms": 1792221887506.0593, "server_ms": 8.182}
+{"event": "shown", "id": "9a2bf3c7fa21", "t_shown_ms": 1792221887701.0, "t_nav_start_ms": 1792221887503.9}
+{"event": "intercept", "id": "c81df7ed3fac", "source": "browser", "target": "http://b.test:8800/go/abc", "status": "Dangerous", "t_click_ms": 1792221892967.0, "t_launch_ms": null, "t_request_ms": 1792221892995.7786, "server_ms": 6.652}
+{"event": "shown", "id": "c81df7ed3fac", "t_shown_ms": 1792221893118.0, "t_nav_start_ms": 1792221892992.7}
+{"event": "intercept", "id": "e2b67a7b35e7", "source": "browser", "target": "http://b.test:8800/go/abc", "status": "Dangerous", "t_click_ms": 1792221898267.0, "t_launch_ms": null, "t_request_ms": 1792221898295.9282, "server_ms": 6.516}
+{"event": "shown", "id": "e2b67a7b35e7", "t_shown_ms": 1792221898416.0, "t_nav_start_ms": 1792221898292.7}
+{"event": "intercept", "id": "31062f502bae", "source": "browser", "target": "http://b.test:8800/go/abc", "status": "Dangerous", "t_click_ms": 1792221903537.0, "t_launch_ms": null, "t_request_ms": 1792221903568.455, "server_ms": 4.999}
+{"event": "shown", "id": "31062f502bae", "t_shown_ms": 1792221903727.0, "t_nav_start_ms": 1792221903565.2}
+{"event": "intercept", "id": "ef06980694af", "source": "browser", "target": "http://b.test:8800/go/abc", "status": "Dangerous", "t_click_ms": 1792221908518.0, "t_launch_ms": null, "t_request_ms": 1792221908551.5352, "server_ms": 7.151}
+{"event": "shown", "id": "ef06980694af", "t_shown_ms": 1792221908688.0, "t_nav_start_ms": 1792221908548.3}
+{"event": "intercept", "id": "e566ed308881", "source": "browser", "target": "http://b.test:8800/go/abc", "status": "Dangerous", "t_click_ms": 1792221913750.0, "t_launch_ms": null, "t_request_ms": 1792221913778.5505, "server_ms": 7.028}
+{"event": "shown", "id": "e566ed308881", "t_shown_ms": 1792221913900.0, "t_nav_start_ms": 1792221913775.7}
+{"event": "intercept", "id": "187affb272a0", "source": "browser", "target": "http://login.test:8800/auth?client_id=x&redirect_uri=http://c.test:8800/cb", "status": "Dangerous", "t_click_ms": 1792221919002.0, "t_launch_ms": null, "t_request_ms": 1792221919025.0615, "server_ms": 6.439}
+{"event": "shown", "id": "187affb272a0", "t_shown_ms": 1792221919220.0, "t_nav_start_ms": 1792221919020.2}
+{"event": "intercept", "id": "6568adc8bfad", "source": "browser", "target": "http://login.test:8800/auth?client_id=x&redirect_uri=http://c.test:8800/cb", "status": "Dangerous", "t_click_ms": 1792221924350.0, "t_launch_ms": null, "t_request_ms": 1792221924371.7056, "server_ms": 5.879}
+{"event": "shown", "id": "6568adc8bfad", "t_shown_ms": 1792221924561.0, "t_nav_start_ms": 1792221924368.9}
+{"event": "intercept", "id": "1f45eebfd1d7", "source": "browser", "target": "http://login.test:8800/auth?client_id=x&redirect_uri=http://c.test:8800/cb", "status": "Dangerous", "t_click_ms": 1792221929752.0, "t_launch_ms": null, "t_request_ms": 1792221929774.4531, "server_ms": 5.843}
+{"event": "shown", "id": "1f45eebfd1d7", "t_shown_ms": 1792221929968.0, "t_nav_start_ms": 1792221929770.3}
+{"event": "intercept", "id": "e5515368e9c6", "source": "browser", "target": "http://login.test:8800/auth?client_id=x&redirect_uri=http://c.test:8800/cb", "status": "Dangerous", "t_click_ms": 1792221935267.0, "t_launch_ms": null, "t_request_ms": 1792221935288.5269, "server_ms": 6.73}
+{"event": "shown", "id": "e5515368e9c6", "t_shown_ms": 1792221935478.0, "t_nav_start_ms": 1792221935285.2}
+{"event": "intercept", "id": "b10cc6a84975", "source": "browser", "target": "http://login.test:8800/auth?client_id=x&redirect_uri=http://c.test:8800/cb", "status": "Dangerous", "t_click_ms": 1792221940667.0, "t_launch_ms": null, "t_request_ms": 1792221940688.7122, "server_ms": 7.568}
+{"event": "shown", "id": "b10cc6a84975", "t_shown_ms": 1792221940883.0, "t_nav_start_ms": 1792221940685.4}
+{"event": "intercept", "id": "92fc8385f40d", "source": "browser", "target": "http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221945999.0, "t_launch_ms": null, "t_request_ms": 1792221946028.8796, "server_ms": 6.551}
+{"event": "shown", "id": "92fc8385f40d", "t_shown_ms": 1792221946152.0, "t_nav_start_ms": 1792221946024.9}
+{"event": "intercept", "id": "f24fba583cec", "source": "browser", "target": "http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221951368.0, "t_launch_ms": null, "t_request_ms": 1792221951399.7837, "server_ms": 7.562}
+{"event": "shown", "id": "f24fba583cec", "t_shown_ms": 1792221951587.0, "t_nav_start_ms": 1792221951396.6}
+{"event": "intercept", "id": "594681e3ea1f", "source": "browser", "target": "http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221956687.0, "t_launch_ms": null, "t_request_ms": 1792221956718.5845, "server_ms": 5.115}
+{"event": "shown", "id": "594681e3ea1f", "t_shown_ms": 1792221956852.0, "t_nav_start_ms": 1792221956715.8}
+{"event": "intercept", "id": "6c0a5fa7a0e5", "source": "browser", "target": "http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221961933.0, "t_launch_ms": null, "t_request_ms": 1792221961960.926, "server_ms": 6.395}
+{"event": "shown", "id": "6c0a5fa7a0e5", "t_shown_ms": 1792221962083.0, "t_nav_start_ms": 1792221961957.2}
+{"event": "intercept", "id": "87c42a45aa67", "source": "browser", "target": "http://b.test:8800/wrapped-dest", "status": "Dangerous", "t_click_ms": 1792221967283.0, "t_launch_ms": null, "t_request_ms": 1792221967314.5425, "server_ms": 6.264}
+{"event": "shown", "id": "87c42a45aa67", "t_shown_ms": 1792221967435.0, "t_nav_start_ms": 1792221967310.9}
+{"event": "intercept", "id": "9c874703beca", "source": "browser", "target": "http://b.test:8800/wrapped-same-dest", "status": "Dangerous", "t_click_ms": 1792221972899.0, "t_launch_ms": null, "t_request_ms": 1792221972919.3726, "server_ms": 4.969}
+{"event": "shown", "id": "9c874703beca", "t_shown_ms": 1792221973045.0, "t_nav_start_ms": 1792221972917.4}
+{"event": "intercept", "id": "b772096fc86b", "source": "browser", "target": "http://b.test:8800/wrapped-same-dest", "status": "Dangerous", "t_click_ms": 1792221974816.0, "t_launch_ms": null, "t_request_ms": 1792221974836.54, "server_ms": 5.166}
+{"event": "shown", "id": "b772096fc86b", "t_shown_ms": 1792221974970.0, "t_nav_start_ms": 1792221974833.7}
+{"event": "intercept", "id": "40b26ed9abbd", "source": "browser", "target": "http://b.test:8800/wrapped-same-dest", "status": "Dangerous", "t_click_ms": 1792221976733.0, "t_launch_ms": null, "t_request_ms": 1792221976751.8635, "server_ms": 5.99}
+{"event": "shown", "id": "40b26ed9abbd", "t_shown_ms": 1792221976874.0, "t_nav_start_ms": 1792221976749.3}
+{"event": "intercept", "id": "c09afd61a13c", "source": "browser", "target": "http://b.test:8800/wrapped-same-dest", "status": "Dangerous", "t_click_ms": 1792221978600.0, "t_launch_ms": null, "t_request_ms": 1792221978619.9556, "server_ms": 5.913}
+{"event": "shown", "id": "c09afd61a13c", "t_shown_ms": 1792221978748.0, "t_nav_start_ms": 1792221978617.5}
+{"event": "intercept", "id": "9b5aad4254a3", "source": "browser", "target": "http://b.test:8800/wrapped-same-dest", "status": "Dangerous", "t_click_ms": 1792221980516.0, "t_launch_ms": null, "t_request_ms": 1792221980534.6382, "server_ms": 6.0}
+{"event": "shown", "id": "9b5aad4254a3", "t_shown_ms": 1792221980657.0, "t_nav_start_ms": 1792221980532.7}
+{"event": "intercept", "id": "c00f36a6e16f", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221981999.0, "t_launch_ms": null, "t_request_ms": 1792221982025.2356, "server_ms": 7.742}
+{"event": "shown", "id": "c00f36a6e16f", "t_shown_ms": 1792221982219.0, "t_nav_start_ms": 1792221982020.1}
+{"event": "intercept", "id": "6d32841f2990", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221990433.0, "t_launch_ms": null, "t_request_ms": 1792221990456.5288, "server_ms": 6.489}
+{"event": "shown", "id": "6d32841f2990", "t_shown_ms": 1792221990650.0, "t_nav_start_ms": 1792221990452.2}
+{"event": "intercept", "id": "445e6c823e17", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792221992066.0, "t_launch_ms": null, "t_request_ms": 1792221992089.6382, "server_ms": 8.542}
+{"event": "shown", "id": "445e6c823e17", "t_shown_ms": 1792221992304.0, "t_nav_start_ms": 1792221992087.5}
+{"event": "intercept", "id": "40146a576efb", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222000399.0, "t_launch_ms": null, "t_request_ms": 1792222000422.1748, "server_ms": 5.272}
+{"event": "shown", "id": "40146a576efb", "t_shown_ms": 1792222000716.0, "t_nav_start_ms": 1792222000419.3}
+{"event": "intercept", "id": "ea5397b6bdda", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222002020.0, "t_launch_ms": null, "t_request_ms": 1792222002043.819, "server_ms": 8.746}
+{"event": "shown", "id": "ea5397b6bdda", "t_shown_ms": 1792222002247.0, "t_nav_start_ms": 1792222002039.6}
+{"event": "intercept", "id": "a628d6db45c0", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222010366.0, "t_launch_ms": null, "t_request_ms": 1792222010393.5283, "server_ms": 7.62}
+{"event": "shown", "id": "a628d6db45c0", "t_shown_ms": 1792222010643.0, "t_nav_start_ms": 1792222010389.5}
+{"event": "intercept", "id": "a21863c48c8a", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222012016.0, "t_launch_ms": null, "t_request_ms": 1792222012046.137, "server_ms": 7.284}
+{"event": "shown", "id": "a21863c48c8a", "t_shown_ms": 1792222012258.0, "t_nav_start_ms": 1792222012041.7}
+{"event": "intercept", "id": "d57d26940024", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222020366.0, "t_launch_ms": null, "t_request_ms": 1792222020399.186, "server_ms": 7.477}
+{"event": "shown", "id": "d57d26940024", "t_shown_ms": 1792222020686.0, "t_nav_start_ms": 1792222020392.9}
+{"event": "intercept", "id": "4399f72447d2", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222021983.0, "t_launch_ms": null, "t_request_ms": 1792222022015.039, "server_ms": 6.053}
+{"event": "shown", "id": "4399f72447d2", "t_shown_ms": 1792222022240.0, "t_nav_start_ms": 1792222022009.5}
+{"event": "intercept", "id": "07a268057a5b", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222030399.0, "t_launch_ms": null, "t_request_ms": 1792222030429.5903, "server_ms": 8.301}
+{"event": "shown", "id": "07a268057a5b", "t_shown_ms": 1792222030650.0, "t_nav_start_ms": 1792222030424.0}
+{"event": "intercept", "id": "a7b1d598d089", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222032050.0, "t_launch_ms": null, "t_request_ms": 1792222032084.7769, "server_ms": 5.494}
+{"event": "shown", "id": "a7b1d598d089", "t_shown_ms": 1792222032332.0, "t_nav_start_ms": 1792222032078.7}
+{"event": "intercept", "id": "ccc04a2cc4a4", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222038814.0, "t_launch_ms": null, "t_request_ms": 1792222038845.4534, "server_ms": 7.602}
+{"event": "shown", "id": "ccc04a2cc4a4", "t_shown_ms": 1792222039085.0, "t_nav_start_ms": 1792222038839.7}
+{"event": "intercept", "id": "6c8769eae667", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222045530.0, "t_launch_ms": null, "t_request_ms": 1792222045559.763, "server_ms": 6.586}
+{"event": "shown", "id": "6c8769eae667", "t_shown_ms": 1792222045836.0, "t_nav_start_ms": 1792222045556.3}
+{"event": "intercept", "id": "891de972db1a", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222052280.0, "t_launch_ms": null, "t_request_ms": 1792222052306.7583, "server_ms": 5.276}
+{"event": "shown", "id": "891de972db1a", "t_shown_ms": 1792222052534.0, "t_nav_start_ms": 1792222052303.1}
+{"event": "intercept", "id": "7d8935a794a1", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222059113.0, "t_launch_ms": null, "t_request_ms": 1792222059137.5657, "server_ms": 6.817}
+{"event": "shown", "id": "7d8935a794a1", "t_shown_ms": 1792222059365.0, "t_nav_start_ms": 1792222059134.8}
+{"event": "intercept", "id": "22382ea6b152", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222137717.0, "t_launch_ms": null, "t_request_ms": 1792222137778.5247, "server_ms": 162.388}
+{"event": "intercept", "id": "cfdb52271655", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222137717.0, "t_launch_ms": null, "t_request_ms": 1792222137891.8535, "server_ms": 50.073}
+{"event": "intercept", "id": "a62e8d629265", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222137717.0, "t_launch_ms": null, "t_request_ms": 1792222137874.15, "server_ms": 73.305}
+{"event": "intercept", "id": "f78cb162787c", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222138698.0, "t_launch_ms": null, "t_request_ms": 1792222138747.7456, "server_ms": 5.646}
+{"event": "intercept", "id": "47b55588d647", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222138698.0, "t_launch_ms": null, "t_request_ms": 1792222138821.345, "server_ms": 5.969}
+{"event": "shown", "id": "47b55588d647", "t_shown_ms": 1792222139059.0, "t_nav_start_ms": 1792222138817.8}
+{"event": "intercept", "id": "7663da65182d", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222140201.0, "t_launch_ms": null, "t_request_ms": 1792222140262.387, "server_ms": 11.182}
+{"event": "shown", "id": "7663da65182d", "t_shown_ms": 1792222140440.0, "t_nav_start_ms": 1792222140258.5}
+{"event": "intercept", "id": "d3716425833f", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222141350.0, "t_launch_ms": null, "t_request_ms": 1792222141374.0596, "server_ms": 8.32}
+{"event": "shown", "id": "d3716425833f", "t_shown_ms": 1792222141565.0, "t_nav_start_ms": 1792222141370.9}
+{"event": "intercept", "id": "7ffc9445e28f", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222142480.0, "t_launch_ms": null, "t_request_ms": 1792222142503.3838, "server_ms": 3.614}
+{"event": "shown", "id": "7ffc9445e28f", "t_shown_ms": 1792222142688.0, "t_nav_start_ms": 1792222142500.0}
+{"event": "intercept", "id": "5bb07dcec1b0", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222143618.0, "t_launch_ms": null, "t_request_ms": 1792222143638.6692, "server_ms": 4.215}
+{"event": "shown", "id": "5bb07dcec1b0", "t_shown_ms": 1792222143821.0, "t_nav_start_ms": 1792222143635.2}
+{"event": "intercept", "id": "ca2f6b008a38", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222144766.0, "t_launch_ms": null, "t_request_ms": 1792222144796.1978, "server_ms": 6.553}
+{"event": "shown", "id": "ca2f6b008a38", "t_shown_ms": 1792222145014.0, "t_nav_start_ms": 1792222144789.4}
+{"event": "intercept", "id": "bc1753e891ca", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222145933.0, "t_launch_ms": null, "t_request_ms": 1792222145955.8262, "server_ms": 7.278}
+{"event": "shown", "id": "bc1753e891ca", "t_shown_ms": 1792222146136.0, "t_nav_start_ms": 1792222145952.7}
+{"event": "intercept", "id": "85f88c95e0db", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222147048.0, "t_launch_ms": null, "t_request_ms": 1792222147075.6118, "server_ms": 7.34}
+{"event": "shown", "id": "85f88c95e0db", "t_shown_ms": 1792222147265.0, "t_nav_start_ms": 1792222147069.4}
+{"event": "intercept", "id": "548a154b6341", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222148183.0, "t_launch_ms": null, "t_request_ms": 1792222148207.2808, "server_ms": 7.052}
+{"event": "shown", "id": "548a154b6341", "t_shown_ms": 1792222148388.0, "t_nav_start_ms": 1792222148203.8}
+{"event": "intercept", "id": "3f19d9751c90", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222149318.0, "t_launch_ms": null, "t_request_ms": 1792222149339.4392, "server_ms": 6.77}
+{"event": "shown", "id": "3f19d9751c90", "t_shown_ms": 1792222149519.0, "t_nav_start_ms": 1792222149335.9}
+{"event": "intercept", "id": "249061c7d76a", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222150448.0, "t_launch_ms": null, "t_request_ms": 1792222150470.1477, "server_ms": 4.71}
+{"event": "shown", "id": "249061c7d76a", "t_shown_ms": 1792222150673.0, "t_nav_start_ms": 1792222150467.0}
+{"event": "intercept", "id": "97820ea332b2", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222151631.0, "t_launch_ms": null, "t_request_ms": 1792222151657.5708, "server_ms": 7.829}
+{"event": "shown", "id": "97820ea332b2", "t_shown_ms": 1792222151862.0, "t_nav_start_ms": 1792222151652.4}
+{"event": "intercept", "id": "b126e690dee1", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222152783.0, "t_launch_ms": null, "t_request_ms": 1792222152805.2961, "server_ms": 6.236}
+{"event": "shown", "id": "b126e690dee1", "t_shown_ms": 1792222152981.0, "t_nav_start_ms": 1792222152801.8}
+{"event": "intercept", "id": "7ec380f4dec1", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222153914.0, "t_launch_ms": null, "t_request_ms": 1792222153935.4033, "server_ms": 5.008}
+{"event": "shown", "id": "7ec380f4dec1", "t_shown_ms": 1792222154202.0, "t_nav_start_ms": 1792222153932.8}
+{"event": "intercept", "id": "960418ac5fcc", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222155100.0, "t_launch_ms": null, "t_request_ms": 1792222155138.1775, "server_ms": 5.782}
+{"event": "shown", "id": "960418ac5fcc", "t_shown_ms": 1792222155343.0, "t_nav_start_ms": 1792222155135.7}
+{"event": "intercept", "id": "c3a13615cda9", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222156281.0, "t_launch_ms": null, "t_request_ms": 1792222156314.1313, "server_ms": 6.007}
+{"event": "shown", "id": "c3a13615cda9", "t_shown_ms": 1792222156524.0, "t_nav_start_ms": 1792222156305.5}
+{"event": "intercept", "id": "160241e43e6a", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222157499.0, "t_launch_ms": null, "t_request_ms": 1792222157533.8638, "server_ms": 5.22}
+{"event": "shown", "id": "160241e43e6a", "t_shown_ms": 1792222157721.0, "t_nav_start_ms": 1792222157525.9}
+{"event": "intercept", "id": "3836a0e83ac1", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222158649.0, "t_launch_ms": null, "t_request_ms": 1792222158672.149, "server_ms": 5.203}
+{"event": "shown", "id": "3836a0e83ac1", "t_shown_ms": 1792222158850.0, "t_nav_start_ms": 1792222158667.6}
+{"event": "intercept", "id": "e58e212e675b", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222159767.0, "t_launch_ms": null, "t_request_ms": 1792222159789.4426, "server_ms": 5.787}
+{"event": "shown", "id": "e58e212e675b", "t_shown_ms": 1792222159973.0, "t_nav_start_ms": 1792222159785.6}
+{"event": "intercept", "id": "75cbddf9fa3e", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222160897.0, "t_launch_ms": null, "t_request_ms": 1792222160940.5173, "server_ms": 6.529}
+{"event": "shown", "id": "75cbddf9fa3e", "t_shown_ms": 1792222161172.0, "t_nav_start_ms": 1792222160935.6}
+{"event": "intercept", "id": "bc3d5e961097", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222162099.0, "t_launch_ms": null, "t_request_ms": 1792222162137.4475, "server_ms": 2.999}
+{"event": "shown", "id": "bc3d5e961097", "t_shown_ms": 1792222162342.0, "t_nav_start_ms": 1792222162133.7}
+{"event": "intercept", "id": "c6929fb55e02", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222163280.0, "t_launch_ms": null, "t_request_ms": 1792222163303.178, "server_ms": 4.913}
+{"event": "shown", "id": "c6929fb55e02", "t_shown_ms": 1792222163482.0, "t_nav_start_ms": 1792222163299.6}
+{"event": "intercept", "id": "facc03f25b07", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222164419.0, "t_launch_ms": null, "t_request_ms": 1792222164457.1602, "server_ms": 3.993}
+{"event": "shown", "id": "facc03f25b07", "t_shown_ms": 1792222164656.0, "t_nav_start_ms": 1792222164453.8}
+{"event": "intercept", "id": "68d2b4b5bb71", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222165585.0, "t_launch_ms": null, "t_request_ms": 1792222165717.9116, "server_ms": 3.549}
+{"event": "shown", "id": "68d2b4b5bb71", "t_shown_ms": 1792222165901.0, "t_nav_start_ms": 1792222165716.1}
+{"event": "intercept", "id": "166e166587f9", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222166880.0, "t_launch_ms": null, "t_request_ms": 1792222166904.3196, "server_ms": 5.647}
+{"event": "shown", "id": "166e166587f9", "t_shown_ms": 1792222167130.0, "t_nav_start_ms": 1792222166900.7}
+{"event": "intercept", "id": "eebe9fb78efe", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222168099.0, "t_launch_ms": null, "t_request_ms": 1792222168122.4548, "server_ms": 6.008}
+{"event": "shown", "id": "eebe9fb78efe", "t_shown_ms": 1792222168322.0, "t_nav_start_ms": 1792222168118.2}
+{"event": "intercept", "id": "8be4e1391106", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222169265.0, "t_launch_ms": null, "t_request_ms": 1792222169286.815, "server_ms": 4.76}
+{"event": "shown", "id": "8be4e1391106", "t_shown_ms": 1792222169481.0, "t_nav_start_ms": 1792222169283.9}
+{"event": "intercept", "id": "ede4466b29e0", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222170417.0, "t_launch_ms": null, "t_request_ms": 1792222170436.581, "server_ms": 8.064}
+{"event": "shown", "id": "ede4466b29e0", "t_shown_ms": 1792222170634.0, "t_nav_start_ms": 1792222170434.8}
+{"event": "intercept", "id": "cd7d8890a29f", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222171564.0, "t_launch_ms": null, "t_request_ms": 1792222171586.8372, "server_ms": 4.9}
+{"event": "shown", "id": "cd7d8890a29f", "t_shown_ms": 1792222171820.0, "t_nav_start_ms": 1792222171583.4}
+{"event": "intercept", "id": "56ab4f817790", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222172765.0, "t_launch_ms": null, "t_request_ms": 1792222172798.621, "server_ms": 6.013}
+{"event": "shown", "id": "56ab4f817790", "t_shown_ms": 1792222172989.0, "t_nav_start_ms": 1792222172791.8}
+{"event": "intercept", "id": "f3a4832215a8", "source": "browser", "target": "http://b.test:8800/landing", "status": "Dangerous", "t_click_ms": 1792222173915.0, "t_launch_ms": null, "t_request_ms": 1792222173935.1821, "server_ms": 5.697}
+{"event": "shown", "id": "f3a4832215a8", "t_shown_ms": 1792222174116.0, "t_nav_start_ms": 1792222173932.6}

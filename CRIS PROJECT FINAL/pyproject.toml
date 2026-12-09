@@ -1,0 +1,17 @@
+# Tool settings for CRIS (Cyber Risk Analysis and Intelligence System).
+# Runtime dependencies are listed in app/requirements.txt; development tools in requirements-dev.txt.
+
+[tool.black]
+line-length = 100
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+ignore_missing_imports = true
+explicit_package_bases = true
+namespace_packages = true

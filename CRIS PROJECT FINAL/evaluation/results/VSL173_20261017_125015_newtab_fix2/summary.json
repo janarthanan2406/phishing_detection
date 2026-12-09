@@ -1,0 +1,30 @@
+{
+ "extension": "C:\\Users\\Lenovo\\Desktop\\FINAL YR PROJECT\\CRIS PROJECT FINAL\\extension",
+ "machine": "VSL173",
+ "system": "Windows-11-10.0.26200-SP0",
+ "python": "3.12.4",
+ "started": "20261017_125015",
+ "rq3": {
+  "S5": {
+   "description": "cross-site link, target=_blank",
+   "expected": "intercepted",
+   "runs": 20,
+   "ok": 20,
+   "observed": {
+    "intercepted": 20
+   },
+   "design_gap": ""
+  },
+  "S6": {
+   "description": "cross-site link, middle click",
+   "expected": "intercepted",
+   "runs": 20,
+   "ok": 20,
+   "observed": {
+    "intercepted": 20
+   },
+   "design_gap": ""
+  }
+ },
+ "rq2": {}
+}

@@ -1,0 +1,321 @@
+{
+ "extension": "C:\\Users\\Lenovo\\Desktop\\FINAL YR PROJECT\\CRIS PROJECT FINAL\\extension",
+ "machine": "VSL173",
+ "system": "Windows-11-10.0.26200-SP0",
+ "python": "3.12.4",
+ "started": "20261017_125212",
+ "rq3": {
+  "S1": {
+   "description": "cross-site link",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S2": {
+   "description": "same-site link",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": ""
+  },
+  "S3": {
+   "description": "www. variant of same site",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": ""
+  },
+  "S4": {
+   "description": "other subdomain of same site",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S5": {
+   "description": "cross-site link, target=_blank",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S6": {
+   "description": "cross-site link, middle click",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S7": {
+   "description": "known wrapper link (google.com/url)",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S7u": {
+   "description": "unknown redirector with URL parameter",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S19": {
+   "description": "other site whose query points back here",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S20": {
+   "description": "sign-in link with redirect_uri",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S9": {
+   "description": "redirect link, destination in query",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S9c": {
+   "description": "opaque redirect link (shortener-like)",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S12": {
+   "description": "button navigating by script",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": "no link was clicked"
+  },
+  "S13": {
+   "description": "button calling window.open",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": "no link was clicked"
+  },
+  "S14": {
+   "description": "form submission to other site",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": "no link was clicked"
+  },
+  "S15": {
+   "description": "page navigating by itself",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": "no click at all"
+  },
+  "S10": {
+   "description": "Continue after a cross-site link",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": ""
+  },
+  "S9b": {
+   "description": "Continue on an opaque redirect link",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": ""
+  },
+  "S20b": {
+   "description": "Continue on a sign-in link",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": ""
+  },
+  "S7b": {
+   "description": "Continue on a known wrapper link",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": ""
+  },
+  "S8": {
+   "description": "known wrapper link on the wrapper's own host",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S11": {
+   "description": "same link clicked again 3 s after Continue",
+   "expected": "intercepted",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "intercepted": 5
+   },
+   "design_gap": ""
+  },
+  "S18": {
+   "description": "other cross-site click < 1 s after Continue",
+   "expected": "opened",
+   "runs": 5,
+   "ok": 5,
+   "observed": {
+    "opened": 5
+   },
+   "design_gap": "2 s window after an approval"
+  },
+  "S16": {
+   "description": "CRIS stopped < 30 s ago",
+   "expected": "opened",
+   "runs": 1,
+   "ok": 1,
+   "observed": {
+    "opened": 1
+   },
+   "design_gap": ""
+  },
+  "S17": {
+   "description": "CRIS stopped > 30 s ago",
+   "expected": "opened",
+   "runs": 1,
+   "ok": 1,
+   "observed": {
+    "opened": 1
+   },
+   "design_gap": ""
+  }
+ },
+ "rq2": {
+  "T1_no_extension_cross_site": {
+   "ok": 30,
+   "harness_ms": {
+    "n": 30,
+    "median": 130.8,
+    "p95": 148.7,
+    "mean": 132.1,
+    "min": 101.3,
+    "max": 166.4
+   }
+  },
+  "T2_extension_cris_on_cross_site": {
+   "ok": 30,
+   "harness_ms": {
+    "n": 30,
+    "median": 307.9,
+    "p95": 350.0,
+    "mean": 312.2,
+    "min": 270.7,
+    "max": 402.7
+   },
+   "click_to_painted_ms": {
+    "n": 28,
+    "median": 222.5,
+    "p95": 316.0,
+    "mean": 233.4,
+    "min": 198.0,
+    "max": 361.0
+   },
+   "server_ms": {
+    "n": 30,
+    "median": 5.9,
+    "p95": 11.2,
+    "mean": 8.2,
+    "min": 3.0,
+    "max": 73.3
+   }
+  },
+  "T3_extension_cris_off_cross_site": {
+   "ok": 30,
+   "harness_ms": {
+    "n": 30,
+    "median": 136.5,
+    "p95": 153.9,
+    "mean": 138.7,
+    "min": 125.3,
+    "max": 163.2
+   }
+  },
+  "T4_extension_cris_on_same_site": {
+   "ok": 30,
+   "harness_ms": {
+    "n": 30,
+    "median": 64.8,
+    "p95": 89.6,
+    "mean": 73.0,
+    "min": 58.7,
+    "max": 91.8
+   }
+  }
+ }
+}

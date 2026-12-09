@@ -1,0 +1,3 @@
+# Everything needed to run the app and the automated tests.
+-r app/requirements.txt
+pytest==9.1.1
